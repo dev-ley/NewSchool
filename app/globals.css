@@ -1,0 +1,29 @@
+
+@import "tailwindcss";
+
+:root {
+  --background: #f5f7fc;
+  --foreground: #202b52;
+  --primary: #536dfe;
+  --secondary: #b7a8ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+}
