@@ -8,36 +8,51 @@ const navigation = [
   { label: "Sobre", href: "/#sobre" },
 ];
 
+function NovaSymbol() {
+  return (
+    <svg
+      viewBox="0 0 100 100"
+      fill="none"
+      className="h-8 w-8"
+      aria-hidden="true"
+    >
+      <path
+        d="M20 78V22L80 78V22"
+        stroke="currentColor"
+        strokeWidth="10"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M50 8L55 23L70 28L55 33L50 48L45 33L30 28L45 23L50 8Z"
+        fill="#B7A8FF"
+      />
+    </svg>
+  );
+}
+
 export default function Header() {
   return (
     <header className="relative z-50 w-full px-5 pt-5 sm:px-8 lg:px-12">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-6">
 
-        {/* Logo */}
-        <Link href="/" className="group flex shrink-0 items-center gap-3">
-          <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#536DFE] text-white shadow-lg shadow-blue-500/20 transition-transform duration-300 group-hover:rotate-6">
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              className="h-6 w-6"
-              stroke="currentColor"
-              strokeWidth="1.8"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <path d="M4 8.5C4 6.57 5.57 5 7.5 5S11 6.57 11 8.5V15" />
-              <path d="M13 9V15.5C13 17.43 14.57 19 16.5 19S20 17.43 20 15.5V9" />
-              <path d="M4 13H11" />
-              <path d="M13 9H20" />
-            </svg>
+        {/* Logo NOVA */}
+        <Link
+          href="/"
+          aria-label="NOVA Language School - Página inicial"
+          className="group flex shrink-0 items-center gap-3"
+        >
+          <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#202B52] text-white shadow-lg shadow-[#202B52]/15 transition-all duration-300 group-hover:-rotate-3 group-hover:scale-105">
+            <NovaSymbol />
           </div>
 
-          <div className="leading-none">
-            <span className="text-xl font-extrabold tracking-[-0.07em] text-[#202B52]">
-              NEWSCHOOL<span className="text-[#536DFE]">.</span>
+          <div className="flex flex-col">
+            <span className="text-[25px] font-extrabold leading-none tracking-[-0.075em] text-[#202B52]">
+              NOVA<span className="text-[#536DFE]">.</span>
             </span>
-            <span className="mt-1.5 block text-[9px] font-semibold tracking-[0.2em] text-slate-400">
-              LANGUAGE EXPERIENCE
+
+            <span className="mt-1.5 text-[8px] font-bold tracking-[0.19em] text-[#8991A8]">
+              LANGUAGE SCHOOL
             </span>
           </div>
         </Link>
@@ -66,6 +81,7 @@ export default function Header() {
             className="group flex items-center gap-1.5 text-sm font-semibold text-[#202B52] transition-colors hover:text-[#536DFE]"
           >
             Entrar
+
             <svg
               className="h-3.5 w-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
               viewBox="0 0 24 24"
@@ -84,6 +100,7 @@ export default function Header() {
             className="group flex items-center gap-2 rounded-full bg-[#536DFE] px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-[#536DFE]/20 transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#4258E8] hover:shadow-xl hover:shadow-[#536DFE]/30"
           >
             Começar agora
+
             <svg
               className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
               viewBox="0 0 24 24"

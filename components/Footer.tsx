@@ -1,6 +1,30 @@
 
 import Link from "next/link";
 
+function NovaSymbol() {
+    return (
+        <svg
+            viewBox="0 0 100 100"
+            fill="none"
+            className="h-9 w-9"
+            aria-hidden="true"
+        >
+            <path
+                d="M20 78V22L80 78V22"
+                stroke="currentColor"
+                strokeWidth="10"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+            />
+
+            <path
+                d="M50 8L55 23L70 28L55 33L50 48L45 33L30 28L45 23L50 8Z"
+                fill="#B7A8FF"
+            />
+        </svg>
+    );
+}
+
 export default function Footer() {
     return (
         <footer className="relative overflow-hidden bg-[#202B52] px-5 pb-8 pt-16 text-white sm:px-8 sm:pt-20 lg:px-12">
@@ -17,14 +41,24 @@ export default function Footer() {
                     {/* Brand */}
                     <div className="max-w-sm">
 
-                        <Link href="/" className="inline-flex flex-col">
-                            <span className="text-3xl font-bold tracking-tight text-white">
-                                NEWSCHOOL<span className="text-[#B7A8FF]">.</span>
-                            </span>
+                        <Link
+                            href="/"
+                            aria-label="NOVA Language School - Página inicial"
+                            className="group inline-flex items-center gap-3"
+                        >
+                            <div className="flex h-14 w-14 items-center justify-center rounded-2xl border border-white/10 bg-white/5 text-white transition-all duration-300 group-hover:-rotate-3 group-hover:bg-white/10">
+                                <NovaSymbol />
+                            </div>
 
-                            <span className="mt-1 text-[9px] font-semibold tracking-[0.3em] text-[#B7A8FF]">
-                                LANGUAGE EXPERIENCE
-                            </span>
+                            <div className="flex flex-col">
+                                <span className="text-3xl font-extrabold leading-none tracking-[-0.075em] text-white">
+                                    NOVA<span className="text-[#B7A8FF]">.</span>
+                                </span>
+
+                                <span className="mt-1.5 text-[8px] font-bold tracking-[0.2em] text-[#B7A8FF]">
+                                    LANGUAGE SCHOOL
+                                </span>
+                            </div>
                         </Link>
 
                         <p className="mt-6 text-sm leading-7 text-white/55">
@@ -35,6 +69,7 @@ export default function Footer() {
 
                         <div className="mt-7 flex items-center gap-3">
                             <span className="h-2 w-2 rounded-full bg-[#536DFE]" />
+
                             <span className="text-xs font-medium tracking-wide text-white/60">
                                 Novas línguas. Novas possibilidades.
                             </span>
@@ -127,7 +162,7 @@ export default function Footer() {
                 <div className="flex flex-col gap-5 pt-7 sm:flex-row sm:items-center sm:justify-between">
 
                     <p className="text-xs text-white/40">
-                        © NewSchool, Todos os direitos reservados.
+                        © NOVA Language School. Todos os direitos reservados.
                     </p>
 
                     <div className="flex flex-wrap items-center gap-5">
