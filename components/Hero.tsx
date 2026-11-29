@@ -1,11 +1,83 @@
 
 import Link from "next/link";
 
+function ArrowIcon() {
+    return (
+        <svg
+            className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+        >
+            <path d="M5 12h14M12 5l7 7-7 7" />
+        </svg>
+    );
+}
+
+function UserIcon() {
+    return (
+        <svg
+            className="h-5 w-5"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.7"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+        >
+            <circle cx="12" cy="8" r="4" />
+            <path d="M5 21v-2a7 7 0 0 1 14 0v2" />
+        </svg>
+    );
+}
+
+function TargetIcon() {
+    return (
+        <svg
+            className="h-5 w-5"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.7"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+        >
+            <circle cx="12" cy="12" r="9" />
+            <circle cx="12" cy="12" r="5" />
+            <circle cx="12" cy="12" r="1" />
+        </svg>
+    );
+}
+
+function SparkleIcon() {
+    return (
+        <svg
+            className="h-5 w-5"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.7"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+        >
+            <path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3Z" />
+        </svg>
+    );
+}
+
 export default function Hero() {
     return (
         <section className="relative isolate overflow-hidden px-5 pb-24 pt-20 sm:px-8 sm:pt-28 lg:px-12 lg:pb-32 lg:pt-28">
             {/* Background */}
             <div className="pointer-events-none absolute -right-40 top-0 -z-10 h-[550px] w-[550px] rounded-full bg-[#B7A8FF]/20 blur-[120px]" />
+
             <div className="pointer-events-none absolute -left-40 bottom-0 -z-10 h-[400px] w-[400px] rounded-full bg-[#536DFE]/10 blur-[120px]" />
 
             <div className="mx-auto grid max-w-7xl items-center gap-16 lg:grid-cols-[1fr_0.95fr] lg:gap-16">
@@ -13,6 +85,7 @@ export default function Hero() {
                 <div className="max-w-2xl">
                     <div className="mb-8 inline-flex items-center gap-2 rounded-full border border-[#536DFE]/10 bg-white/80 px-4 py-2.5 shadow-sm shadow-[#202B52]/5 backdrop-blur">
                         <span className="h-2 w-2 rounded-full bg-[#536DFE]" />
+
                         <span className="text-[11px] font-bold tracking-[0.12em] text-[#536DFE]">
                             APRENDA NO SEU RITMO
                         </span>
@@ -23,14 +96,17 @@ export default function Hero() {
                         <br />
                         você quer falar.
                         <br />
+
                         <span className="relative inline-block text-[#536DFE]">
                             A confiança
                             <br />
                             para usar.
+
                             <svg
                                 className="absolute -bottom-2 left-0 w-full"
                                 viewBox="0 0 300 12"
                                 fill="none"
+                                aria-hidden="true"
                             >
                                 <path
                                     d="M3 8C75 2 191 2 297 7"
@@ -51,22 +127,12 @@ export default function Hero() {
                     {/* Buttons */}
                     <div className="mt-10 flex flex-col gap-4 sm:flex-row">
                         <Link
-                            href="/#contato"
+                            href="/#contato-formulario"
                             className="group inline-flex items-center justify-center gap-3 rounded-full bg-[#536DFE] px-8 py-4 text-sm font-semibold text-white shadow-xl shadow-[#536DFE]/20 transition-all duration-300 hover:-translate-y-1 hover:bg-[#4258E8] hover:shadow-2xl hover:shadow-[#536DFE]/30"
                         >
                             Agendar aula experimental
 
-                            <svg
-                                className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
-                                viewBox="0 0 24 24"
-                                fill="none"
-                                stroke="currentColor"
-                                strokeWidth="2"
-                                strokeLinecap="round"
-                                strokeLinejoin="round"
-                            >
-                                <path d="M5 12h14M12 5l7 7-7 7" />
-                            </svg>
+                            <ArrowIcon />
                         </Link>
 
                         <Link
@@ -83,6 +149,7 @@ export default function Hero() {
                                 strokeWidth="1.8"
                                 strokeLinecap="round"
                                 strokeLinejoin="round"
+                                aria-hidden="true"
                             >
                                 <path d="m9 18 6-6-6-6" />
                             </svg>
@@ -92,25 +159,15 @@ export default function Hero() {
                     {/* Benefits */}
                     <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-5 border-t border-[#202B52]/10 pt-7">
                         <div className="flex items-center gap-3">
-                            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#EEF0FF] text-[#536DFE]">
-                                <svg
-                                    className="h-5 w-5"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    strokeWidth="1.7"
-                                    strokeLinecap="round"
-                                    strokeLinejoin="round"
-                                >
-                                    <circle cx="12" cy="8" r="4" />
-                                    <path d="M5 21v-2a7 7 0 0 1 14 0v2" />
-                                </svg>
+                            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#EEF0FF] text-[#536DFE]">
+                                <UserIcon />
                             </div>
 
                             <div>
                                 <p className="text-sm font-bold text-[#202B52]">
                                     Aulas individuais
                                 </p>
+
                                 <p className="mt-1 text-xs text-[#8992A8]">
                                     Atenção dedicada a você
                                 </p>
@@ -118,25 +175,15 @@ export default function Hero() {
                         </div>
 
                         <div className="flex items-center gap-3">
-                            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#F0EBFF] text-[#8069D8]">
-                                <svg
-                                    className="h-5 w-5"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    strokeWidth="1.7"
-                                    strokeLinecap="round"
-                                    strokeLinejoin="round"
-                                >
-                                    <path d="M12 3v18M3 12h18" />
-                                    <circle cx="12" cy="12" r="9" />
-                                </svg>
+                            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#F0EBFF] text-[#8069D8]">
+                                <TargetIcon />
                             </div>
 
                             <div>
                                 <p className="text-sm font-bold text-[#202B52]">
                                     Aprendizagem personalizada
                                 </p>
+
                                 <p className="mt-1 text-xs text-[#8992A8]">
                                     Foco nos seus objetivos
                                 </p>
@@ -157,11 +204,11 @@ export default function Hero() {
                             className="h-full w-full object-cover"
                         />
 
-                        <div className="absolute inset-0 bg-gradient-to-t from-[#202B52]/55 via-transparent to-transparent" />
+                        <div className="absolute inset-0 bg-gradient-to-t from-[#202B52]/60 via-transparent to-transparent" />
 
                         <div className="absolute bottom-8 left-8 right-8">
                             <span className="inline-flex rounded-full border border-white/30 bg-white/15 px-4 py-2 text-[10px] font-bold tracking-[0.16em] text-white backdrop-blur-md">
-                                LEARNING WITHOUT LIMITS
+                                NOVOS IDIOMAS, NOVOS CAMINHOS
                             </span>
 
                             <p className="mt-4 max-w-xs text-2xl font-bold leading-tight text-white sm:text-3xl">
@@ -170,7 +217,7 @@ export default function Hero() {
                         </div>
                     </div>
 
-                    {/* Floating flags */}
+                    {/* Languages card */}
                     <div className="absolute -left-6 top-10 hidden items-center gap-3 rounded-2xl border border-white/80 bg-white/95 px-4 py-3 shadow-xl shadow-[#202B52]/10 backdrop-blur-xl sm:flex">
                         <div className="flex -space-x-2">
                             <img
@@ -190,6 +237,7 @@ export default function Hero() {
                             <p className="text-xs font-bold text-[#202B52]">
                                 Novas culturas
                             </p>
+
                             <p className="mt-1 text-[10px] text-[#8992A8]">
                                 Novas possibilidades
                             </p>
@@ -199,23 +247,14 @@ export default function Hero() {
                     {/* Bottom floating card */}
                     <div className="absolute -bottom-7 right-5 hidden items-center gap-3 rounded-2xl border border-white/80 bg-white/95 px-5 py-4 shadow-xl shadow-[#202B52]/10 backdrop-blur-xl sm:flex sm:right-8">
                         <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#536DFE] text-white">
-                            <svg
-                                className="h-5 w-5"
-                                viewBox="0 0 24 24"
-                                fill="none"
-                                stroke="currentColor"
-                                strokeWidth="1.7"
-                                strokeLinecap="round"
-                                strokeLinejoin="round"
-                            >
-                                <path d="M12 3 14.5 9.5 21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3Z" />
-                            </svg>
+                            <SparkleIcon />
                         </div>
 
                         <div>
                             <p className="text-sm font-bold text-[#202B52]">
                                 Uma jornada única
                             </p>
+
                             <p className="mt-1 text-xs text-[#8992A8]">
                                 No seu ritmo e do seu jeito
                             </p>

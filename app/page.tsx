@@ -10,7 +10,7 @@ import Footer from "@/components/Footer";
 
 export default function Home() {
     return (
-        <main className="min-h-screen overflow-hidden bg-[#F5F7FC]">
+        <main className="min-h-screen overflow-hidden bg-[#F5F7FC] pt-24 lg:pt-28">
             <Header />
             <Hero />
             <OurProposal />
@@ -22,3 +22,4 @@ export default function Home() {
         </main>
     );
 }
+''

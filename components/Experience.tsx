@@ -6,32 +6,32 @@ const benefits = [
         number: "01",
         title: "Aulas individuais",
         description:
-            "Um professor dedicado a você, respeitando seu ritmo e suas necessidades.",
+            "Atenção dedicada para que você aprenda com liberdade, confiança e no seu próprio ritmo.",
     },
     {
         number: "02",
         title: "Acompanhamento próximo",
         description:
-            "Uma jornada acompanhada de perto, com orientação durante cada etapa.",
+            "Você não aprende sozinho. Nosso trabalho é acompanhar sua evolução em cada etapa.",
     },
     {
         number: "03",
         title: "Aprendizado personalizado",
         description:
-            "Conteúdos e atividades alinhados aos seus objetivos e interesses.",
+            "As aulas são planejadas considerando seus objetivos, interesses e necessidades.",
     },
     {
         number: "04",
         title: "Conexão humana",
         description:
-            "Aprenda com professores que tornam cada conversa uma oportunidade de evolução.",
+            "Aprenda com professores que valorizam a conversa, a troca de experiências e o seu desenvolvimento.",
     },
 ];
 
 export default function Experience() {
     return (
         <section
-            id="experiencia"
+            id="metodologia"
             className="relative overflow-hidden bg-white px-5 py-24 sm:px-8 lg:px-12 lg:py-32"
         >
             <div className="pointer-events-none absolute -left-48 top-24 h-96 w-96 rounded-full bg-[#B7A8FF]/10 blur-3xl" />
@@ -54,9 +54,10 @@ export default function Experience() {
                     </h2>
 
                     <p className="mt-7 max-w-lg text-sm leading-8 text-[#66708B] sm:text-base">
-                        Mais do que ensinar uma nova língua, queremos
-                        proporcionar uma experiência de aprendizado
-                        próxima, personalizada e conectada aos seus objetivos.
+                        Acreditamos que aprender uma nova língua vai além
+                        de memorizar palavras. Por isso, oferecemos uma
+                        experiência próxima, personalizada e construída
+                        para acompanhar sua evolução.
                     </p>
 
                     {/* Benefits */}
@@ -84,7 +85,7 @@ export default function Experience() {
                     </div>
 
                     <Link
-                        href="/#contato"
+                        href="/#contato-formulario"
                         className="mt-10 inline-flex items-center gap-3 rounded-full bg-[#536DFE] px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-[#536DFE]/20 transition-all duration-300 hover:-translate-y-1 hover:bg-[#4059E8]"
                     >
                         Conheça nossa proposta
@@ -101,6 +102,9 @@ export default function Experience() {
                         <img
                             src="https://images.openai.com/static-rsc-4/KONtyZEDgZUB9Yzp3ZBxyAQ2XUPOTEgZnAP6_qUQO7Fi1e_3jmgipLLHlkyl6jRMTx3Y8dP9IBWBeZb6hwdQTkbmo1AmrUFr3_bYFtb6DGGGhpCjGlIFHa3-RylxihjS31hKJ4dPcu48PNATCf5hrViXrn4iWJTaCM1Mz934UGyglGcFOWpbzIereT7nyk6j?purpose=fullsize"
                             alt="Aula online com interação entre professor e aluno"
+                            width={1200}
+                            height={900}
+                            loading="lazy"
                             className="h-[480px] w-full object-cover sm:h-[580px]"
                         />
 
@@ -146,8 +150,6 @@ export default function Experience() {
                             </p>
                         </div>
                     </div>
-
-        
                 </div>
             </div>
         </section>

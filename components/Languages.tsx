@@ -6,24 +6,24 @@ const languages = [
         name: "Inglês",
         subtitle: "O idioma das conexões globais.",
         description:
-            "Amplie seus horizontes, explore novas oportunidades e tenha confiança para se comunicar em diferentes situações.",
+            "Amplie seus horizontes, explore novas oportunidades e desenvolva confiança para se comunicar em diferentes situações.",
         image:
             "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1200&q=85",
         imageAlt: "Big Ben e Parlamento de Londres",
         number: "01",
-        tag: "GLOBAL CONNECTIONS",
+        tag: "CONEXÕES GLOBAIS",
         accent: "from-[#536DFE]/70 to-[#202B52]/10",
     },
     {
         name: "Francês",
         subtitle: "Uma língua, novas perspectivas.",
         description:
-            "Descubra novas culturas, conecte-se com pessoas e explore as possibilidades que o francês pode proporcionar.",
+            "Conheça novas culturas, amplie suas possibilidades de comunicação e descubra tudo o que o francês pode proporcionar.",
         image:
             "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=85",
         imageAlt: "Torre Eiffel em Paris",
         number: "02",
-        tag: "CULTURE & EXPRESSION",
+        tag: "CULTURA E EXPRESSÃO",
         accent: "from-[#B7A8FF]/60 to-[#202B52]/10",
     },
 ];
@@ -35,13 +35,15 @@ export default function Languages() {
             className="relative overflow-hidden bg-[#F5F7FC] px-5 py-24 sm:px-8 lg:px-12 lg:py-32"
         >
             <div className="mx-auto max-w-7xl">
+
                 {/* Section heading */}
                 <div className="mb-14 flex flex-col justify-between gap-6 md:mb-16 md:flex-row md:items-end">
                     <div className="max-w-2xl">
                         <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#536DFE]/15 bg-white px-4 py-2">
                             <span className="h-2 w-2 rounded-full bg-[#536DFE]" />
+
                             <span className="text-[10px] font-bold tracking-[0.18em] text-[#536DFE]">
-                                EXPLORE POSSIBILITIES
+                                DESCUBRA NOVOS IDIOMAS
                             </span>
                         </div>
 
@@ -54,9 +56,9 @@ export default function Languages() {
                     </div>
 
                     <p className="max-w-sm text-sm leading-7 text-[#66708B] sm:text-base">
-                        Escolha o idioma que combina com seus objetivos.
-                        Nós ajudamos você a transformar esse aprendizado
-                        em novas experiências.
+                        Cada idioma oferece uma nova maneira de se comunicar,
+                        conhecer culturas e explorar oportunidades.
+                        Descubra qual combina com seus objetivos.
                     </p>
                 </div>
 
@@ -72,6 +74,7 @@ export default function Languages() {
                                 <img
                                     src={language.image}
                                     alt={language.imageAlt}
+                                    loading="lazy"
                                     className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                                 />
 
@@ -112,10 +115,11 @@ export default function Languages() {
                                     </span>
 
                                     <Link
-                                        href="/#contato"
+                                        href="/#contato-formulario"
                                         className="inline-flex items-center gap-2 text-sm font-semibold text-[#536DFE] transition-all hover:gap-3"
                                     >
                                         Quero aprender
+
                                         <span aria-hidden="true">↗</span>
                                     </Link>
                                 </div>
@@ -125,22 +129,38 @@ export default function Languages() {
                 </div>
 
                 {/* Bottom message */}
-                <div className="mt-14 flex flex-col items-center justify-between gap-5 rounded-3xl border border-[#536DFE]/10 bg-white/70 px-7 py-7 text-center sm:flex-row sm:text-left">
-                    <div>
+                <div className="relative mt-14 flex flex-col items-center justify-between gap-6 overflow-hidden rounded-3xl border border-[#536DFE]/10 bg-white px-7 py-8 text-center sm:flex-row sm:text-left sm:px-10">
+                    <div className="absolute -right-10 -top-20 h-40 w-40 rounded-full bg-[#B7A8FF]/15 blur-3xl" />
+
+                    <div className="relative">
                         <p className="text-lg font-semibold text-[#202B52]">
-                            Seu próximo capítulo começa aqui.
+                            Ainda não sabe por onde começar?
                         </p>
-                        <p className="mt-1 text-sm text-[#8991A8]">
-                            Encontre o idioma que abre novas portas para você.
+
+                        <p className="mt-2 max-w-lg text-sm leading-relaxed text-[#8991A8]">
+                            Converse com a gente e descubra qual idioma
+                            faz mais sentido para seus planos.
                         </p>
                     </div>
 
                     <Link
-                        href="/#contato"
-                        className="inline-flex shrink-0 items-center justify-center gap-3 rounded-full bg-[#536DFE] px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-[#536DFE]/20 transition-all hover:-translate-y-0.5 hover:bg-[#4059E8]"
+                        href="/#contato-formulario"
+                        className="relative inline-flex shrink-0 items-center justify-center gap-3 rounded-full bg-[#536DFE] px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-[#536DFE]/20 transition-all hover:-translate-y-0.5 hover:bg-[#4059E8]"
                     >
-                        Começar minha jornada
-                        <span aria-hidden="true">→</span>
+                        Falar com a NOVA
+
+                        <svg
+                            className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            strokeWidth="2"
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            aria-hidden="true"
+                        >
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
                     </Link>
                 </div>
             </div>
